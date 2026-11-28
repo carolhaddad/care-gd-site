@@ -52,7 +52,7 @@ V.home = function home() {
         ${[
           [
             "Pegue o código",
-            "Na aba Perfil, copie o código e cole no Gêmeo Digital. <a class=\"btn sm simulator-link\" href=\"https://google.com\" target=\"_blank\" rel=\"noopener\">Abrir o Gêmeo Digital</a>",
+            "Na aba Perfil, copie o código e cole no Gêmeo Digital. <a class=\"btn sm simulator-link\" href=\"https://carolhaddad.github.io/care-gd/\" target=\"_blank\" rel=\"noopener\">Abrir o Gêmeo Digital</a>",
           ],
           [
             "Personalize",
