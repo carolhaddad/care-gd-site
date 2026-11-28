@@ -6,7 +6,7 @@ V.profile = function profile() {
     <div class="card">
       <div class="th2">
         <div>
-          <h2>Perfil desta apresentação</h2>
+          <h2>Conecte o gêmeo digital</h2>
           <p class="sub">Use o mesmo código no gêmeo digital para compartilhar os dados.</p>
         </div>
       </div>
@@ -22,7 +22,7 @@ V.profile = function profile() {
         </div>
         <p class="profile-pairing-status" id="profile-code-status" role="status" aria-live="polite"></p>
       </div>
-      <p class="sub">O código serve para separar dados entre apresentações; não é uma senha nem um mecanismo de autenticação.</p>
+      <p class="sub">O código serve para separar dados entre contas; não é uma senha nem um mecanismo de autenticação.</p>
     </div>
   `;
 };

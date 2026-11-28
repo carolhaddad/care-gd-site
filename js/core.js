@@ -59,8 +59,8 @@ const TIT = {
   ],
   stories: ["Histórias", "Escolha uma aventura para criar ou ler."],
   profile: [
-    "Perfil da apresentação",
-    "Mantenha os dados do site e do gêmeo digital separados por apresentação.",
+    "Seu id único",
+    "Mantenha os dados do site e do gêmeo digital separados só para você.",
   ],
   editor: ["Criar história", "Construa o grafo de cenas e escolhas."],
   read: ["Hora da história", "Escolha o que acontece em cada cena."],
@@ -115,13 +115,13 @@ let S = {
       r: 5,
       t: "Trabalho lindo e muito importante.",
     },
-    { n: "Prof. Carlos", 
+    { n: "Avaliador 2", 
       r: 5, 
-      t: "Os alunos adoram o jogo sem punição." },
+      t: "Avaliação em andamento" },
     {
-      n: "Gabriela, psicóloga",
+      n: "Avaliador 3",
       r: 5,
-      t: "CAA fácil de personalizar. Quero mais temas!",
+      t: "Avaliação em andamento",
     },
   ],
   stories: [],
@@ -131,13 +131,8 @@ let S = {
   stTab: "read",
   fromEd: false,
 };
-const MANUAL_URL =
-  ""; /* link ou caminho do manual (ex.: "manual-care.pdf" ou link do Drive) */
-const DRIVE_VIDEO_ID =
-  ""; /* cole aqui o ID do vídeo do Drive (…/file/d/ID/view) */
-S.vid = DRIVE_VIDEO_ID
-  ? "https://drive.google.com/file/d/" + DRIVE_VIDEO_ID + "/preview"
-  : "";
+const MANUAL_URL = "https://drive.google.com/file/d/1_oxom4r2ACFuCu-CqwiN0kKDw4M-W2Te/view?usp=sharing"
+S.vid = "https://drive.google.com/file/d/1Ekvb5EYmSRDiEnSuBenezYrbSkTW59aP/preview";
 const FIL = {
   Protanopia: "url(#protanopia)",
   Deuteranopia: "url(#deuteranopia)",
@@ -424,7 +419,6 @@ Object.assign(window, {
   MODES,
   S,
   MANUAL_URL,
-  DRIVE_VIDEO_ID,
   FIL,
   SCN,
   em,
