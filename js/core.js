@@ -110,18 +110,18 @@ let S = {
   contrast: false,
   prevTheme: null,
   reviews: [
-    {
+      {
       n: "Ritamaria, musicoterapeuta voltada à inclusão",
       r: 5,
       t: "Trabalho lindo e muito importante.",
     },
-    { n: "Avaliador 2", 
+    { n: "Manoel, 18 anos, nível 1 de suporte", 
       r: 5, 
-      t: "Avaliação em andamento" },
+      t: "O modo arte é legal!" },
     {
-      n: "Avaliador 3",
+      n: "Giuliano, 20 anos, nível 1 de suporte",
       r: 5,
-      t: "Avaliação em andamento",
+      t: "Interações muito legais, bem pensado!",
     },
   ],
   stories: [],
